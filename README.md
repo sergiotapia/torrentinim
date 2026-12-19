@@ -119,3 +119,8 @@ These websites were supported but they have gone down.
 - @anacrolix
 - The Nim discord server and the people who volunteer their
 time.
+
+## License
+
+Torrentinim uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+Earlier contributions from other authors remain under the [original MIT license](LICENSE-MIT).

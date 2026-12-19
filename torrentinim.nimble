@@ -3,7 +3,7 @@
 version       = "0.9.1"
 author        = "Sergio Tapia"
 description   = "A very low memory-footprint, self hosted API-only torrent search engine. Sonarr + Radarr Compatible"
-license       = "MIT"
+license       = "LicenseRef-MITNC-1.0"
 srcDir        = "src"
 bin           = @["torrentinim"]
 
